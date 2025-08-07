@@ -1,0 +1,17 @@
+{
+    "local": {
+        "host": "http://netease-gms-jx-integration.localtest.me:16100",
+        "client_id": "lh10-dev",
+        "client_secret": "lh10-dev-secret"
+    },
+    "jx-integration": {
+        "host": "https://netease-gms-jx-integration.lh10dev.leihuo.netease.com",
+        "client_id": "lh10-dev",
+        "client_secret": "lh10-dev-secret"
+    },
+    "port-forward": {
+        "host": "http://127.0.0.1:12345",
+        "client_id": "lh10-dev",
+        "client_secret": "lh10-dev-secret"
+    }
+}

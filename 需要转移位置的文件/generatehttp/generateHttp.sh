@@ -1,0 +1,1 @@
+go run main.go -source ../../services/tb-activity/internal/svc/endpoint.go -output output/generated.go

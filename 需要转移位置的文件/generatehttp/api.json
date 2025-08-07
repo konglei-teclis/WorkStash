@@ -1,0 +1,72 @@
+{
+    "project": "lh10",
+    "revision": "202508012231",
+    "Gac2Gas": {
+        "ClientMessage": {
+            "Committer": "SYSTEM",
+            "Desc": "通用的客户端消息结构",
+            "Args": [
+                {
+                    "Name": "Url",
+                    "Type": "string",
+                    "Comment": "完整URL",
+                    "List": false
+                },
+                {
+                    "Name": "Method",
+                    "Type": "string",
+                    "Comment": "http Method",
+                    "List": false
+                },
+                {
+                    "Name": "Body",
+                    "Type": "string",
+                    "Comment": "http Body",
+                    "List": false
+                },
+                {
+                    "Name": "NeedCompress",
+                    "Type": "bool",
+                    "Comment": "是否压缩",
+                    "List": false
+                }
+            ],
+            "ID": "1",
+            "Qa": "SYSTEM"
+        }
+    },
+    "Gas2Gac": {
+        "ServerMessage": {
+        "Committer": "SYSTEM",
+        "Desc": "通用的服务端消息结构",
+        "Args": [
+            {
+                "Name": "Url",
+                "Type": "string",
+                "Comment": "完整URL",
+                "List": false
+            },
+            {
+                "Name": "Method",
+                "Type": "string",
+                "Comment": "http Method",
+                "List": false
+            },
+            {
+                "Name": "ResponseData",
+                "Type": "string",
+                "Comment": "可能的返回数据",
+                "List": false
+            },
+            {
+                "Name": "StatusCode",
+                "Type": "int",
+                "Comment": "状态码",
+                "List": false
+            }
+        ],
+        "ID": "1",
+        "Qa": "SYSTEM"
+        }
+    }
+}
